@@ -117,7 +117,3 @@ The goal is not just to pass the Network+ exam, but to develop knowledge that ca
 ## Repository Status
 
 This repository is actively under development. Study guides will be added and updated as each objective is completed and reviewed.
-
-## Disclaimer
-
-This is an independent educational resource and is not affiliated with or endorsed by CompTIA. Learners are encouraged to use the official CompTIA exam objectives, additional study resources, and hands-on practice when preparing for certification.
